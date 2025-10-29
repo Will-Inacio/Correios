@@ -1,0 +1,49 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container-geral {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    background-image: url(imagem/cep-1.webp);
+    background-position:center ;
+    background-size: cover;
+    background-repeat: no-repeat; 
+    
+}
+
+.lado-esquerdo {
+    display: flex;
+    flex: 2;
+    align-items: center;
+    justify-content: center;
+   
+ 
+}
+
+.lado-direito {
+    display: flex;
+    flex: 3;
+    align-items: center;
+    justify-content: center;
+}
+
+.cep{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 100;
+    
+}
+.titulo-cep {
+    font-size: 2em;
+    color: #333;  /* Mude a cor conforme o fundo */
+    background-color: rgba(255, 255, 255, 0.7); /* Fundo leve para contraste */
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-align: center;
+    font-family: Arial, sans-serif; 
+}
